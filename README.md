@@ -1,12 +1,12 @@
 # Nothing to Network
 
-![Nothing to Network — A neural network, one derivative at a time.](docs/banner.svg)
+![A computation graph for x squared plus 3x, with both derivative paths contributing to 2x plus 3](docs/cover.png)
 
 A scalar automatic-differentiation engine and multilayer perceptron built in plain Python. Follow a value through the forward pass, accumulate gradients through a computation graph, and train a tiny nonlinear model.
 
-**[Explore the visual demo](docs/index.html)** · **[Read the notebook](MultiLayerPerceptron.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
+**[Get the browser explorer](docs/index.html)** · **[Read the notebook](MultiLayerPerceptron.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
 
-The browser explorer runs locally: download this repository, then open `docs/index.html`. GitHub displays HTML source rather than executing it. The explorer is an educational companion; its toy examples are labelled separately from notebook results.
+To run the browser explorer, download this repository and open `docs/index.html`. It uses small examples you can change and replay.
 
 ## What is implemented
 
@@ -31,9 +31,12 @@ This is an educational scalar engine. It does not implement tensor kernels or GP
 
 ![Earlier training visualization](Training_Visualization.gif)
 
-## A useful question to explore
+<details>
+<summary>Change the learning rate and train again</summary>
 
-**How do shared graph nodes accumulate gradients correctly?** The source and visual explorer show the mechanics behind the answer.
+Watch the four sample points and the loss curve together. A shared input accumulates a contribution from every downstream use.
+
+</details>
 
 ## Learning context
 
