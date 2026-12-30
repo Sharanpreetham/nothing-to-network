@@ -4,9 +4,9 @@
 
 A scalar automatic-differentiation engine and multilayer perceptron built in plain Python. Follow a value through the forward pass, accumulate gradients through a computation graph, and train a tiny nonlinear model.
 
-**[Get the browser explorer](docs/index.html)** · **[Read the notebook](MultiLayerPerceptron.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
+**[Open the browser explorer](https://sharanpreetham.github.io/nothing-to-network/)** · **[Read the notebook](MultiLayerPerceptron.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
 
-To run the browser explorer, download this repository and open `docs/index.html`. It uses small examples you can change and replay.
+The explorer uses small examples you can change and replay. Nothing to install.
 
 ## What is implemented
 
@@ -41,3 +41,7 @@ Watch the four sample points and the loss curve together. A shared input accumul
 ## Learning context
 
 This is a learning implementation in the progression covered by Andrej Karpathy's [micrograd](https://github.com/karpathy/micrograd) and [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html). The repository demonstrates implementation practice and investigation; it is not presented as a novel architecture. External datasets and dependencies retain their own terms.
+
+## License
+
+[MIT](LICENSE)
